@@ -28,3 +28,44 @@ Route layout, demand, traffic, and bus timing are synthetic examples. This proje
 ## License
 
 The original project code is available under the MIT License.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["headwaylab"]
+    root --> n0["app.js: JavaScript module"]
+    root --> n1["index.html: Web application entry page"]
+    root --> n2["styles.css: Stylesheet"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `headwaylab` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 6 |
+| **Primary Languages** | HTML (1), CSS (1), JavaScript (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `app.js` | File | 1 | JavaScript module |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `styles.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
